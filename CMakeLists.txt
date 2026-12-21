@@ -25,3 +25,4 @@ find_package(CUDAToolkit REQUIRED)
 # 添加子项目
 add_subdirectory(00-test)
 add_subdirectory(01-hello)
+add_subdirectory(02-reduce)

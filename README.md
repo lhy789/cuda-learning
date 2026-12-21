@@ -7,6 +7,7 @@ CUDA C++ 学习示例。每个示例都可以单独编译和运行。
 | `00-test` | `test` | Warp 内广播、相邻线程取值和规约求和 |
 | `01-hello` | `hello` | GPU 线程打印示例 |
 | `01-hello` | `add` | 向量加法及 CPU 结果校验 |
+| [02-reduce](02-reduce/README.md) | `run_reduce` | 规约求和、逐版优化原理与有效带宽对比 |
 
 ## 编译与运行
 
